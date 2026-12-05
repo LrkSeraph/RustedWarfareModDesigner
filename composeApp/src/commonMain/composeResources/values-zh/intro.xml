@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="intro_subtitle">打开现有工程，或新建工程。</string>
+    <string name="recent_projects">最近工程</string>
+    <string name="no_recent_projects">暂无最近工程。</string>
+    <string name="project_missing">磁盘上不存在</string>
+    <string name="browse_project">选择工程文件夹</string>
+
+</resources>

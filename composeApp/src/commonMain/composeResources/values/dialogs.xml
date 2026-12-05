@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="create_project_title">Create Project</string>
+    <string name="project_name">Project name</string>
+    <string name="project_path">Project path</string>
+    <string name="project_description">Description</string>
+    <string name="project_min_version">Target version</string>
+
+    <string name="import_title">Import .rwmod</string>
+    <string name="import_source">Source .rwmod</string>
+    <string name="import_drop_hint">Drop a .rwmod here</string>
+    <string name="import_drop_only">Only .rwmod files can be imported.</string>
+    <string name="import_target_parent">Destination folder</string>
+    <string name="import_target_name">New project folder name</string>
+    <string name="importing">Importing…</string>
+    <string name="import_failed">Import failed</string>
+
+    <string name="export_title">Export .rwmod</string>
+    <string name="export_path">Export file</string>
+    <string name="exporting">Exporting…</string>
+    <string name="export_failed">Export failed</string>
+
+    <string name="about_title">About</string>
+    <string name="about_body">A RustedWarfare mod workspace built on ModCore.</string>
+    <string name="version_label">Version</string>
+    <string name="tech_stack">Kotlin 2.5.0 · Compose Multiplatform 1.13.0 · Material 3 · Navigation 3</string>
+
+    <string name="close_dirty_title">Unsaved changes</string>
+    <string name="close_dirty_message">Save changes before closing this tab?</string>
+    <string name="save_and_close">Save and close</string>
+
+    <string name="new_unit_title">New Unit</string>
+    <string name="unit_display_name">Unit name</string>
+    <string name="new_folder_title">New Folder</string>
+    <string name="folder_name">Folder name</string>
+    <string name="rename_title">Rename</string>
+    <string name="new_name">New name</string>
+    <string name="delete_title">Move to .removed?</string>
+    <string name="delete_message">Renamed with a .removed suffix; restore it manually if needed.</string>
+
+    <!-- Dialog validation -->
+    <string name="validation_project_name_required">Project name is required.</string>
+    <string name="validation_project_path_required">Project path is required.</string>
+    <string name="validation_name_required">Name is required.</string>
+    <string name="validation_export_path_required">Export path is required.</string>
+    <string name="validation_path_invalid">Enter a valid file-system path.</string>
+    <string name="validation_import_required">Choose a source .rwmod and a destination folder.</string>
+
+</resources>

@@ -1,0 +1,20 @@
+* text=auto
+
+# Shell / Windows launchers
+*.sh text eol=lf
+*.bat text eol=crlf
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.jar binary
+*.zip binary
+*.rwmod binary
+*.apk binary
+*.ttf binary
+*.otf binary

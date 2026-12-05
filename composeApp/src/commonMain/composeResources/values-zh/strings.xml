@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <!-- 产品与品牌名不翻译。 -->
+    <string name="app_name">RustedWarfareModDesigner</string>
+    <string name="brand_powered_by">Powered by</string>
+
+    <!-- 菜单 -->
+    <string name="menu_file">文件</string>
+    <string name="menu_help">帮助</string>
+    <string name="menu_about">关于</string>
+    <string name="menu_open_project">打开工程…</string>
+    <string name="menu_save">保存</string>
+    <string name="menu_import_rwmod">导入 (.rwmod)…</string>
+    <string name="menu_export_rwmod">导出 (.rwmod)…</string>
+    <string name="menu_close_project">关闭工程</string>
+    <string name="menu_exit">退出</string>
+
+    <!-- 通用动词 -->
+    <string name="action_open">打开</string>
+    <string name="action_create">创建</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_save">保存</string>
+    <string name="action_close">关闭</string>
+    <string name="action_delete">删除</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_browse">浏览…</string>
+    <string name="action_import">导入</string>
+    <string name="action_export">导出</string>
+    <string name="action_remove">移除</string>
+    <string name="action_discard">放弃</string>
+
+    <!-- 保存状态 -->
+    <string name="saved">已保存</string>
+    <string name="saving">保存中…</string>
+    <string name="save_failed">保存失败</string>
+    <plurals name="unit_count">
+        <item quantity="other">%1$d 个单位</item>
+    </plurals>
+
+    <!-- 文件信息 -->
+    <string name="file_path">路径</string>
+    <string name="file_size">大小</string>
+
+    <!-- 文件拖放 -->
+    <string name="drop_project_hint">松开以打开工程文件夹</string>
+    <string name="drop_project_only">只能拖入工程文件夹</string>
+
+    <!-- 无障碍 -->
+    <string name="resize_file_tree">拖拽调整文件树宽度</string>
+
+</resources>

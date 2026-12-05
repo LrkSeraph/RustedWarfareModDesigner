@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="unit_editor">Unit Editor</string>
+    <string name="add_section">Add Section</string>
+    <string name="add_property">Add property</string>
+    <string name="remove_section">Remove section</string>
+    <string name="remove_property">Remove property</string>
+    <string name="no_properties">No properties</string>
+    <string name="section_kind">Section type</string>
+    <string name="section_name">Section name</string>
+    <string name="section_argument">Section suffix</string>
+    <string name="section_exists">That section already exists.</string>
+    <string name="section_invalid">Choose a valid section type and name.</string>
+    <string name="property_key">Key</string>
+    <string name="property_value">Value</string>
+
+    <string name="unit_preview">Unit Preview</string>
+    <string name="preview_loading">Loading unit…</string>
+    <string name="preview_unrenderable">This unit has no body image to render.</string>
+    <string name="preview_load_failed">Could not load the unit art: %1$s</string>
+    <string name="preview_mode_static">Still</string>
+    <string name="preview_mode_move">Move</string>
+    <string name="preview_mode_attack">Attack</string>
+    <string name="preview_mode_turn">Turn</string>
+    <string name="preview_team_original">Original</string>
+    <string name="preview_team_number">%1$d</string>
+    <string name="preview_play">Play</string>
+    <string name="preview_pause">Pause</string>
+    <string name="preview_reroll">New terrain</string>
+    <string name="preview_zoom_out">Zoom map out</string>
+    <string name="preview_zoom_in">Zoom map in</string>
+    <string name="preview_frames">%1$d frames · %2$d×%3$d</string>
+    <string name="uuid">UUID</string>
+    <string name="sections">sections</string>
+    <string name="properties">properties</string>
+    <string name="radius">Radius</string>
+    <string name="mass">Mass</string>
+    <string name="price">Price</string>
+    <string name="max_hp">Max HP</string>
+
+    <string name="mod_info_title">Title</string>
+    <string name="mod_info_description">Description</string>
+    <string name="mod_info_tags">Tags (comma separated)</string>
+    <string name="mod_info_id">Mod ID</string>
+    <string name="required_mods">Required mods (comma separated)</string>
+    <string name="required_mods_message">Required mods message</string>
+
+    <!-- Editor lint: shown inline below the property row. -->
+    <string name="lint_type_int">Expected an integer, got “%1$s”.</string>
+    <string name="lint_type_number">Expected a number, got “%1$s”.</string>
+    <string name="lint_type_bool">Expected true or false, got “%1$s”.</string>
+    <string name="lint_type_color">Expected a color such as #RRGGBB, got “%1$s”.</string>
+    <string name="lint_type_price">Expected a price such as 500 or 500, gold=5, got “%1$s”.</string>
+    <string name="lint_property_version">%1$s requires %2$s or newer; target is %3$s.</string>
+    <string name="lint_resource_image">Image not found in the project: %1$s</string>
+    <string name="lint_resource_audio">Audio not found in the project: %1$s</string>
+
+    <string name="drop_resource_hint">Drop images or audio to add them to the project</string>
+    <string name="drop_tree_hint">Drop ini, images or audio to import them</string>
+    <string name="resource_imported">Added %1$s</string>
+    <string name="resource_import_converted">Converted to %1$s</string>
+    <string name="resource_import_unsupported">Only image or audio files can be added.</string>
+    <string name="resource_import_unsupported_tree">Only ini, image or audio files can be imported.</string>
+    <string name="resource_import_invalid_name">Cannot use this file name: %1$s</string>
+    <string name="resource_import_failed">Could not add %1$s: %2$s</string>
+    <string name="resource_import_conversion_failed">Could not convert %1$s: %2$s</string>
+    <string name="resource_import_wrong_directory">INI units can only be imported below units/: %1$s</string>
+
+</resources>

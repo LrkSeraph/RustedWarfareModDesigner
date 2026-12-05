@@ -1,0 +1,29 @@
+# Gradle / Kotlin
+.gradle/
+.gradle-isolated/
+**/.gradle/
+**/build/
+**/.kotlin/
+gradlew-isolated
+gradlew-isolated.bat
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.fleet/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scratch / logs / local-only files
+work/
+tmp/
+backup/
+*.log
+*.hprof
+BUILDING.md

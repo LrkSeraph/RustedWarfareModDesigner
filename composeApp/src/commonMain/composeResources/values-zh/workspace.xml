@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="workspace_project_files">工程文件</string>
+    <string name="file_tree_empty">暂无文件。</string>
+    <string name="new_unit">新建单位</string>
+    <string name="new_folder">新建文件夹</string>
+    <string name="copy_path">复制路径</string>
+    <string name="close_tab">关闭标签页</string>
+
+    <string name="doc_empty_title">双击左侧文件打开</string>
+    <string name="doc_empty_open_mod_info">打开 mod-info.txt</string>
+    <string name="doc_empty_open_readme">打开 README.md</string>
+    <string name="doc_image_failed">无法解码这张图片。</string>
+    <string name="doc_binary_title">没有可用的编辑器</string>
+    <string name="doc_audio_title">尚未实现音频预览</string>
+    <string name="unloaded_unit_warning">该单位无法解析。可编辑原始文本，修复后刷新工程。</string>
+
+    <string name="loading_project">正在加载工程…</string>
+    <string name="project_load_failed">无法加载工程</string>
+    <string name="project_load_failed_hint">检查工程目录和单位 JSON。</string>
+    <string name="retry_load">重试</string>
+    <string name="back_to_intro">返回</string>
+
+    <string name="select_project_directory">选择工程文件夹</string>
+    <string name="select_rwmod_file">选择 .rwmod 文件</string>
+    <string name="select_export_file">选择导出文件</string>
+    <string name="select_target_directory">选择目标文件夹</string>
+
+    <string name="export_success_message">导出完成</string>
+
+</resources>

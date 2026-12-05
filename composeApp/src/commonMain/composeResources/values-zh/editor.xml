@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="unit_editor">单位编辑器</string>
+    <string name="add_section">添加 section</string>
+    <string name="add_property">添加属性</string>
+    <string name="remove_section">删除 section</string>
+    <string name="remove_property">删除属性</string>
+    <string name="no_properties">暂无属性</string>
+    <string name="section_kind">section 类型</string>
+    <string name="section_name">section 名称</string>
+    <string name="section_argument">section 后缀</string>
+    <string name="section_exists">该 section 已存在。</string>
+    <string name="section_invalid">请选择有效的 section 类型和名称。</string>
+    <string name="property_key">键</string>
+    <string name="property_value">值</string>
+
+    <string name="unit_preview">单位预览</string>
+    <string name="preview_loading">正在加载单位…</string>
+    <string name="preview_unrenderable">该单位没有可用于渲染的车体贴图。</string>
+    <string name="preview_load_failed">无法加载单位贴图：%1$s</string>
+    <string name="preview_mode_static">静止</string>
+    <string name="preview_mode_move">移动</string>
+    <string name="preview_mode_attack">攻击</string>
+    <string name="preview_mode_turn">旋转</string>
+    <string name="preview_team_original">原色</string>
+    <string name="preview_team_number">%1$d</string>
+    <string name="preview_play">播放</string>
+    <string name="preview_pause">暂停</string>
+    <string name="preview_reroll">换地形</string>
+    <string name="preview_zoom_out">缩小地图</string>
+    <string name="preview_zoom_in">放大地图</string>
+    <string name="preview_frames">%1$d 帧 · %2$d×%3$d</string>
+    <string name="uuid">UUID</string>
+    <string name="sections">section</string>
+    <string name="properties">属性</string>
+    <string name="radius">半径</string>
+    <string name="mass">质量</string>
+    <string name="price">价格</string>
+    <string name="max_hp">最大生命</string>
+
+    <string name="mod_info_title">标题</string>
+    <string name="mod_info_description">简介</string>
+    <string name="mod_info_tags">标签（逗号分隔）</string>
+    <string name="mod_info_id">Mod ID</string>
+    <string name="required_mods">依赖模组（逗号分隔）</string>
+    <string name="required_mods_message">依赖提示</string>
+
+    <!-- 编辑器 lint：显示在属性行下方。 -->
+    <string name="lint_type_int">应为整数，当前为“%1$s”。</string>
+    <string name="lint_type_number">应为数字，当前为“%1$s”。</string>
+    <string name="lint_type_bool">应为 true 或 false，当前为“%1$s”。</string>
+    <string name="lint_type_color">应为颜色，例如 #RRGGBB，当前为“%1$s”。</string>
+    <string name="lint_type_price">应为价格，例如 500 或 500, gold=5，当前为“%1$s”。</string>
+    <string name="lint_property_version">%1$s 需要 %2$s 或更高版本；当前目标为 %3$s。</string>
+    <string name="lint_resource_image">工程中找不到图片：%1$s</string>
+    <string name="lint_resource_audio">工程中找不到音频：%1$s</string>
+
+    <string name="drop_resource_hint">松开以将图片或音频加入工程</string>
+    <string name="drop_tree_hint">松开以导入 ini、图片或音频</string>
+    <string name="resource_imported">已添加 %1$s</string>
+    <string name="resource_import_converted">已转换为 %1$s</string>
+    <string name="resource_import_unsupported">只能添加图片或音频文件。</string>
+    <string name="resource_import_unsupported_tree">只能导入 ini、图片或音频文件。</string>
+    <string name="resource_import_invalid_name">无法使用该文件名：%1$s</string>
+    <string name="resource_import_failed">无法添加 %1$s：%2$s</string>
+    <string name="resource_import_conversion_failed">无法转换 %1$s：%2$s</string>
+    <string name="resource_import_wrong_directory">ini 单位只能导入到 units/ 下：%1$s</string>
+
+</resources>

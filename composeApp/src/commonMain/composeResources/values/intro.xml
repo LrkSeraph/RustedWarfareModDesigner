@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="intro_subtitle">Open an existing project, or create a new one.</string>
+    <string name="recent_projects">Recent projects</string>
+    <string name="no_recent_projects">No recent projects.</string>
+    <string name="project_missing">Missing on disk</string>
+    <string name="browse_project">Choose project folder</string>
+
+</resources>

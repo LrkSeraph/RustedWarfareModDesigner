@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="create_project_title">新建工程</string>
+    <string name="project_name">工程名称</string>
+    <string name="project_path">工程路径</string>
+    <string name="project_description">简介</string>
+    <string name="project_min_version">目标版本</string>
+
+    <string name="import_title">导入 .rwmod</string>
+    <string name="import_source">源 .rwmod</string>
+    <string name="import_drop_hint">将 .rwmod 拖到这里</string>
+    <string name="import_drop_only">只能导入 .rwmod 文件。</string>
+    <string name="import_target_parent">目标文件夹</string>
+    <string name="import_target_name">新工程文件夹名</string>
+    <string name="importing">导入中…</string>
+    <string name="import_failed">导入失败</string>
+
+    <string name="export_title">导出 .rwmod</string>
+    <string name="export_path">导出文件</string>
+    <string name="exporting">导出中…</string>
+    <string name="export_failed">导出失败</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_body">基于 ModCore 的 RustedWarfare 模组工作区。</string>
+    <string name="version_label">版本</string>
+    <string name="tech_stack">Kotlin 2.5.0 · Compose Multiplatform 1.13.0 · Material 3 · Navigation 3</string>
+
+    <string name="close_dirty_title">有未保存的修改</string>
+    <string name="close_dirty_message">关闭标签页前要保存修改吗？</string>
+    <string name="save_and_close">保存并关闭</string>
+
+    <string name="new_unit_title">新建单位</string>
+    <string name="unit_display_name">单位名称</string>
+    <string name="new_folder_title">新建文件夹</string>
+    <string name="folder_name">文件夹名称</string>
+    <string name="rename_title">重命名</string>
+    <string name="new_name">新名称</string>
+    <string name="delete_title">移动到 .removed？</string>
+    <string name="delete_message">将加上 .removed 后缀，可手动恢复。</string>
+
+    <!-- 对话框校验 -->
+    <string name="validation_project_name_required">工程名称不能为空。</string>
+    <string name="validation_project_path_required">工程路径不能为空。</string>
+    <string name="validation_name_required">名称不能为空。</string>
+    <string name="validation_export_path_required">导出路径不能为空。</string>
+    <string name="validation_path_invalid">路径不合法。</string>
+    <string name="validation_import_required">请选择源 .rwmod 和目标文件夹。</string>
+
+</resources>

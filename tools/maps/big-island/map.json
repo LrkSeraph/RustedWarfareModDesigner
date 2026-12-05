@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "map": "[p2]Big Island (2p)",
+  "source": "assets/maps/skirmish/[p2]Big Island (2p).tmx",
+  "tileSize": 20,
+  "mapWidth": 180,
+  "mapHeight": 180,
+  "crop": {
+    "x": 865,
+    "y": 1075,
+    "width": 1200,
+    "height": 1200
+  },
+  "anchors": {
+    "land": {
+      "x": 645,
+      "y": 695,
+      "tileX": 75,
+      "tileY": 88,
+      "clearance": 3,
+      "cameraX": 632.3508893593265,
+      "cameraY": 657.0526680779794
+    },
+    "air": {
+      "x": 625,
+      "y": 635,
+      "tileX": 74,
+      "tileY": 85,
+      "clearance": 0,
+      "cameraX": 625,
+      "cameraY": 635
+    },
+    "water": {
+      "x": 565,
+      "y": 535,
+      "tileX": 71,
+      "tileY": 80,
+      "clearance": 3,
+      "cameraX": 565,
+      "cameraY": 535
+    },
+    "underwater": {
+      "x": 565,
+      "y": 535,
+      "tileX": 71,
+      "tileY": 80,
+      "clearance": 3,
+      "cameraX": 565,
+      "cameraY": 535
+    }
+  },
+  "verification": {
+    "landClearance": 3,
+    "waterClearance": 3,
+    "layers": [
+      "Ground"
+    ]
+  }
+}

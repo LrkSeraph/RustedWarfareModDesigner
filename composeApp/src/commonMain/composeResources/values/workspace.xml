@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+
+    <string name="workspace_project_files">Project Files</string>
+    <string name="file_tree_empty">No files yet.</string>
+    <string name="new_unit">New Unit</string>
+    <string name="new_folder">New Folder</string>
+    <string name="copy_path">Copy Path</string>
+    <string name="close_tab">Close tab</string>
+
+    <string name="doc_empty_title">Double-click a file to open it</string>
+    <string name="doc_empty_open_mod_info">Open mod-info.txt</string>
+    <string name="doc_empty_open_readme">Open README.md</string>
+    <string name="doc_image_failed">Could not decode this image.</string>
+    <string name="doc_binary_title">No editor for this file</string>
+    <string name="doc_audio_title">Audio preview is not implemented</string>
+    <string name="unloaded_unit_warning">This unit could not be parsed. Edit the raw text and refresh the project when it is fixed.</string>
+
+    <string name="loading_project">Loading project…</string>
+    <string name="project_load_failed">Could not load the project</string>
+    <string name="project_load_failed_hint">Check the project folder and its unit JSON.</string>
+    <string name="retry_load">Retry</string>
+    <string name="back_to_intro">Back</string>
+
+    <string name="select_project_directory">Select project directory</string>
+    <string name="select_rwmod_file">Select .rwmod file</string>
+    <string name="select_export_file">Select export file</string>
+    <string name="select_target_directory">Select destination directory</string>
+
+    <string name="export_success_message">Export finished</string>
+
+</resources>
