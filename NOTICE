@@ -1,0 +1,25 @@
+RustedWarfareModDesigner
+Copyright (c) 2026 SeraphLRK
+
+This repository contains third-party game assets and sample data from
+Rusted Warfare.
+
+The MIT License in LICENSE applies to the original source code and
+documentation in this repository, except for the third-party assets listed
+below.
+
+Third-party assets NOT covered by the MIT License include, but are not
+limited to:
+
+- docs/Mod/ (Rusted Warfare unit samples, images, and format references)
+- tools/maps/ and tools/water/ (map and terrain images)
+- composeApp/src/commonMain/composeResources/files/unit-kit.zip
+  (packaged Rusted Warfare sprites, effects, and map resources)
+- Rusted Warfare game artwork appearing in documentation screenshots
+
+These assets remain the property of their respective owners and are included
+only for format research, import regression testing, and preview rendering.
+Rusted Warfare and its assets are not affiliated with this project.
+
+If you are a rights holder and believe an asset should not be distributed
+here, please open an issue and it will be removed.
