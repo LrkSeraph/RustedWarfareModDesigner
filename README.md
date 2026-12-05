@@ -30,6 +30,13 @@ A desktop mod designer for Rusted Warfare, built with Kotlin Multiplatform and C
 
 ## 快速开始
 
+### 获取代码
+
+```bash
+git clone https://github.com/LrkSeraph/RustedWarfareModDesigner.git
+cd RustedWarfareModDesigner
+```
+
 ### 环境要求
 
 - JDK 21
