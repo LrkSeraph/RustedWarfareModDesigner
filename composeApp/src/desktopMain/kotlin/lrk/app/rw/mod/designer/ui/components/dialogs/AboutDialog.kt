@@ -47,7 +47,7 @@ fun AboutDialog(onDismiss: () -> Unit) {
                     style = MaterialTheme.typography.titleMedium,
                 )
                 Text(
-                    text = "${stringResource(Res.string.version_label)} 1.0.0",
+                    text = "${stringResource(Res.string.version_label)} 0.0.1",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )

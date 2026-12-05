@@ -59,10 +59,24 @@ compose.desktop {
     application {
         mainClass = "lrk.app.rw.mod.designer.Main"
 
+        buildTypes {
+            release {
+                // Navigation 3 / kotlinx.serialization rely on generated
+                // serializers; keep the release app-image unobfuscated until
+                // the required ProGuard keep rules are added.
+                proguard {
+                    isEnabled.set(false)
+                }
+            }
+        }
+
         nativeDistributions {
-            targetFormats(TargetFormat.Dmg, TargetFormat.Exe, TargetFormat.AppImage)
+            targetFormats(TargetFormat.Dmg, TargetFormat.Exe)
             packageName = "lrk.app.rw.mod.designer"
-            packageVersion = "1.0.0"
+            packageVersion = "0.0.1"
+            description = "Rusted Warfare mod designer"
+            vendor = "SeraphLRK"
+            copyright = "Copyright \u00a9 2026 SeraphLRK"
         }
     }
 }

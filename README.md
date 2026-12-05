@@ -37,9 +37,13 @@ git clone https://github.com/LrkSeraph/RustedWarfareModDesigner.git
 cd RustedWarfareModDesigner
 ```
 
+### 预构建包
+
+Linux x64 的 app-image 压缩包发布在 [Releases](https://github.com/LrkSeraph/RustedWarfareModDesigner/releases)。解压后运行 `./run.sh` 或 `./bin/lrk.app.rw.mod.designer`，无需单独安装 JDK。
+
 ### 环境要求
 
-- JDK 21
+- JDK 21（仅从源码构建时需要）
 - Linux、macOS 或 Windows 桌面环境
 
 ### 构建、测试与运行
